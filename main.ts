@@ -19,3 +19,4 @@ if (back !== entry) {
   throw new Error('readback mismatch');
 }
 console.log(`${back.length} characters: ${back}`);
+// Revision note: garlic butter plus bloomed seasoning plus starchy water is one upgrade, three beats.
