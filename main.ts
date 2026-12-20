@@ -1,5 +1,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 
+// One sentence, one technique: blooming the packet's own seasoning
+// in garlic butter, finished with starchy water as the sauce.
 const entry =
   'Crisp golden garlic in foaming butter, bloom the seasoning in it until caramel-sweet, then toss the noodles with starchy water for a silky, glossy sauce clinging to every strand.';
 
