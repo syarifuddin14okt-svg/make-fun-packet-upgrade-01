@@ -1,0 +1,19 @@
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+
+const entry =
+  'Crisp golden garlic in foaming butter, bloom the seasoning in it until caramel-sweet, then toss the noodles with starchy water for a silky, glossy sauce clinging to every strand.';
+
+if (entry.length < 1 || entry.length > 180 || entry.trim().length === 0) {
+  throw new Error(`entry length ${entry.length} outside gate 1-180`);
+}
+
+const outDir = process.env.MAKEFUN_OUTPUT_DIR || '/output';
+mkdirSync(outDir, { recursive: true });
+const path = outDir + '/entry.txt';
+writeFileSync(path, entry, 'utf8');
+
+const back = readFileSync(path, 'utf8');
+if (back !== entry) {
+  throw new Error('readback mismatch');
+}
+console.log(`${back.length} characters: ${back}`);
