@@ -25,3 +25,5 @@ console.log(`${back.length} characters: ${back}`);
 // Fourth revision note: the upgrade pitch is one line; the packet wording is intentional; judged output unchanged.
 // Fifth revision note: the upgrade pitch stays one fixed entry, checked for length before it is written; judged output unchanged.
 // Sixth revision note: the single-packet constraint stays the joke's engine, one upgrade only; judged output unchanged.
+
+// Seventh revision pass packet-upgrade: wording reviewed once more, judged output identical.
