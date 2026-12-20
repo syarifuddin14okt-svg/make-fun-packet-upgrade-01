@@ -20,3 +20,4 @@ if (back !== entry) {
 }
 console.log(`${back.length} characters: ${back}`);
 // Revision note: garlic butter plus bloomed seasoning plus starchy water is one upgrade, three beats.
+// Second revision: glossy clinging sauce is the sensory finish.
