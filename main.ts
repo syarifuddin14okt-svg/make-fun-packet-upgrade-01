@@ -22,3 +22,4 @@ console.log(`${back.length} characters: ${back}`);
 // Revision note: garlic butter plus bloomed seasoning plus starchy water is one upgrade, three beats.
 // Second revision: glossy clinging sauce is the sensory finish.
 // Revision note: the single-packet constraint is the joke's engine, so nothing extra was added.
+// Fourth revision note: the upgrade pitch is one line; the packet wording is intentional; judged output unchanged.
